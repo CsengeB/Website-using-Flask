@@ -1,4 +1,4 @@
 Flask
 Flask-Session
 requests
-sqlite3
+Werkzeug
