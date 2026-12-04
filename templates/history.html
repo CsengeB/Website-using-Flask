@@ -1,0 +1,34 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    History
+{% endblock %}
+
+{% block main %}
+  <h1>Purchase history</h1>
+
+{% if items %}
+  <table class="table table-striped">
+    <thead>
+      <tr>
+        <th class="text-end">Name</th>
+        <th class="text-end">Colour</th>
+        <th class="text-end">Price</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        {% for item in items %}
+          <tr>
+            <td class="text-end">{{ item.name }}</td>
+            <td class="text-end">{{ item.colour }}</td>
+            <td class="text-end">{{ item.price }}€</td>
+          </tr>
+        {% endfor %}
+      </tr>
+    </tbody>
+  </table>
+{% else %}
+  <p>There are no previous purchases.</p>
+{% endif %}
+{% endblock %}

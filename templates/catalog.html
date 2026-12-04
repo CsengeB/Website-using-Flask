@@ -1,0 +1,79 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Catalog
+{% endblock %}
+
+{% block main %}
+<div class="catalog-grid">
+  <article class="product-card">
+    <div class="product-media">
+      <img src="{{ url_for('static', filename='tapa.jpeg') }}" class="card-img-top" alt="..." >
+    </div>
+
+    <div class="product-body">
+      <div class="product-meta-row">
+        <p class="product-category">Xbox · black</p>
+        <p class="product-price">6.99 €</p>
+      </div>
+      <h2 class="product-title">Tapa antipolvo xbox series X</h2>
+    </div>
+
+    <form action="/add_to_cart" method="post">
+      <input type="hidden" name="product_id" value="1">
+      <input type="hidden" name="name" value="Tapa antipolvo xbox series X">
+      <input type="hidden" name="colour" value="black">
+      <input type="hidden" name="price" value="6.99">
+      <button type="submit" class="cart-btn">
+      <span class="cart-plus" aria-hidden="true">Add to cart</span>
+      </button>
+    </form>
+  </article>
+  <article class="product-card">
+    <div class="product-media">
+      <img src="{{ url_for('static', filename='stand.jpeg') }}" class="card-img-top" alt="..." >
+    </div>
+
+    <div class="product-body">
+      <div class="product-meta-row">
+        <p class="product-category">PSONE · white</p>
+        <p class="product-price">6.99 €</p>
+      </div>
+      <h2 class="product-title">STAND PSONE</h2>
+    </div>
+
+    <form action="/add_to_cart" method="post">
+      <input type="hidden" name="product_id" value="2">
+      <input type="hidden" name="name" value="STAND PSONE">
+      <input type="hidden" name="colour" value="black">
+      <input type="hidden" name="price" value="6.99">
+      <button type="submit" class="cart-btn">
+      <span class="cart-plus" aria-hidden="true">Add to cart</span>
+      </button>
+    </form>
+  </article>
+    <article class="product-card">
+    <div class="product-media">
+      <img src="{{ url_for('static', filename='standvertical.jpeg') }}" class="card-img-top" alt="..." >
+    </div>
+
+    <div class="product-body">
+      <div class="product-meta-row">
+        <p class="product-category">PS2 · black</p>
+        <p class="product-price">7.99 €</p>
+      </div>
+      <h2 class="product-title">Stand vertical PS2</h2>
+    </div>
+
+    <form action="/add_to_cart" method="post">
+      <input type="hidden" name="product_id" value="3">
+      <input type="hidden" name="name" value="Stand vertical PS2">
+      <input type="hidden" name="colour" value="black">
+      <input type="hidden" name="price" value="7.99">
+      <button type="submit" class="cart-btn">
+      <span class="cart-plus" aria-hidden="true">Add to cart</span>
+      </button>
+    </form>
+  </article>
+</div>
+{% endblock %}
